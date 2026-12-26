@@ -1,0 +1,8 @@
+{
+  "droppeditemtweaks.config.static-items": "Static Items",
+  "droppeditemtweaks.config.static-items.description": "Stop items from bobbing up and down when dropped on the ground.",
+  "droppeditemtweaks.config.prevent-item-spinning": "Prevent Item Spinning",
+  "droppeditemtweaks.config.prevent-item-spinning.description": "Stop items from spinning when dropped on the ground.\nThe Item will not face you.",
+  "droppeditemtweaks.config.dropped-stack-item-count": "Dropped Stack Item Count",
+  "droppeditemtweaks.config.dropped-stack-item-count.description": "The max amount of dropped items to render. This does not scale like vanilla. Set to 0 to disable."
+}

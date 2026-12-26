@@ -1,0 +1,8 @@
+{
+  "droppeditemtweaks.config.static-items": "アイテムを静止させる",
+  "droppeditemtweaks.config.static-items.description": "地面に落ちたアイテムが上下に浮き沈みしないようにします。",
+  "droppeditemtweaks.config.prevent-item-spinning": "アイテムの回転を止める",
+  "droppeditemtweaks.config.prevent-item-spinning.description": "地面に落ちたアイテムが回転しないようにします。\nアイテムは自分の方を向かなくなります。",
+  "droppeditemtweaks.config.dropped-stack-item-count": "ドロップアイテムの描画個数",
+  "droppeditemtweaks.config.dropped-stack-item-count.description": "描画するドロップアイテムの最大個数です。バニラのようなスケーリングはしません。0で無効になります。"
+}
