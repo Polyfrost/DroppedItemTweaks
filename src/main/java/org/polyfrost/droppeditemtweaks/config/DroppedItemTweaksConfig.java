@@ -14,20 +14,20 @@ public class DroppedItemTweaksConfig extends Config {
 
 
     @Switch(
-        title = "Static Items",
-        description = "Stop items from bobbing up and down when dropped on the ground."
+        title = "droppeditemtweaks.config.static-items",
+        description = "droppeditemtweaks.config.static-items.description"
     )
     public boolean staticItems;
 
     @Switch(
-        title = "Prevent Item Spinning",
-        description = "Stop items from spinning when dropped on the ground.\nThe Item will not face you."
+        title = "droppeditemtweaks.config.prevent-item-spinning",
+        description = "droppeditemtweaks.config.prevent-item-spinning.description"
     )
     public boolean preventItemSpinning;
 
     @Slider(
-        title = "Dropped Stack Item Count",
-        description = "The max amount of dropped items to render. This does not scale like vanilla. Set to 0 to disable.",
+        title = "droppeditemtweaks.config.dropped-stack-item-count",
+        description = "droppeditemtweaks.config.dropped-stack-item-count.description",
         max = 64
     )
     public int droppedStackItemCount = 0;
